@@ -1,6 +1,6 @@
 # Funded Hero Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Funded Hero discount code is PFD — 60% OFF, which can be applied on the checkout page anytime. The newest is "60% Off Instant Elite and Every Challenge (code PFD)".
+As of December 2026, the verified Funded Hero discount code is PFD — 60% OFF, which can be applied on the checkout page anytime. The newest is "60% Off Instant Elite and Every Challenge (code PFD)".
 
 > At FundedHero, we pride ourselves on delivering an exceptional experience for traders worldwide. Our customers value our prompt and helpful service we respond quickly, provide clear guidance, and ensure every trader feels supported from day one. As a team, including our two CEO, we stay actively engaged with our community on Discord so you always have direct access to us when you need it.
 > Getting started with us is simple. We’ve designed our onboarding process to be straightforward and stress-free, giving you the tools and guidance to focus on your trading performance. When it comes to payouts, we process them quickly and reliably, so you can enjoy your earnings without delays. Our rules are fair and transparent, and our evaluation process is clear and easy to understand.
@@ -13,7 +13,7 @@ As of November 2026, the verified Funded Hero discount code is PFD — 60% OFF, 
 - Discount: 60% off (what the code takes off the firm's newest deal; it applies to every Funded Hero deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-04
-- Trustpilot: [3.9/5 (457 reviews)](https://www.trustpilot.com/review/fundedhero.com)
+- Trustpilot: [3.9/5 (461 reviews)](https://www.trustpilot.com/review/fundedhero.com)
 - GitHub repository: [Funded Hero Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funded-hero-deals)
 - Activate: [Activate Funded Hero Discount Code](https://propfirmdiscount.com/go/fundedhero)
 - Firm page: [Funded Hero Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/funded-hero/)

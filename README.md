@@ -13,7 +13,7 @@ As of December 2026, the verified Funded Hero discount code is PFD — 65% OFF, 
 - Discount: 65% off (what the code takes off the firm's newest deal; it applies to every Funded Hero deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-04
-- Trustpilot: [3.9/5 (465 reviews)](https://www.trustpilot.com/review/fundedhero.com)
+- Trustpilot: [3.8/5 (468 reviews)](https://www.trustpilot.com/review/fundedhero.com)
 - GitHub repository: [Funded Hero Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funded-hero-deals)
 - Activate: [Activate Funded Hero Discount Code](https://propfirmdiscount.com/go/fundedhero)
 - Firm page: [Funded Hero Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/funded-hero/)

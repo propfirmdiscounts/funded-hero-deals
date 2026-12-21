@@ -2,7 +2,10 @@
 
 As of December 2026, the verified Funded Hero discount code is PFD — 65% OFF, which can be applied on the checkout page anytime. The newest is "60% Off Instant Elite and Every Challenge (code PFD)".
 
-> Hero and Villain account families anchor this Funded Hero profile, which pairs company information, contact details and trader reviews with regular challenge fees by account type and size. One-step, two-step and three-step evaluations in both families, plus Instant Hero, Instant Villain and Instant Elite routes, let Forex/CFD traders compare entry fee against profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate Funded Hero deals page.
+> At FundedHero, we pride ourselves on delivering an exceptional experience for traders worldwide. Our customers value our prompt and helpful service we respond quickly, provide clear guidance, and ensure every trader feels supported from day one. As a team, including our two CEO, we stay actively engaged with our community on Discord so you always have direct access to us when you need it.
+> Getting started with us is simple. We’ve designed our onboarding process to be straightforward and stress-free, giving you the tools and guidance to focus on your trading performance. When it comes to payouts, we process them quickly and reliably, so you can enjoy your earnings without delays. Our rules are fair and transparent, and our evaluation process is clear and easy to understand.
+> Our platform is built with you in mind, featuring powerful tools like a lot size calculator and a P&amp;L calendar to help you trade smarter. And if issues arise such as payment concerns our support team is here to resolve them efficiently, because your trust is our top priority.
+> We’re more than just a prop firm we’re your partner in trading success. At FundedHero, we’re committed to helping you reach your goals with fairness, speed, and a personal touch.
 >
 > — Funded Hero, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundedhero.com)
 
@@ -10,7 +13,7 @@ As of December 2026, the verified Funded Hero discount code is PFD — 65% OFF, 
 - Discount: 65% off (what the code takes off the firm's newest deal; it applies to every Funded Hero deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-04
-- Trustpilot: [3.8/5 (466 reviews)](https://www.trustpilot.com/review/fundedhero.com)
+- Trustpilot: [3.8/5 (465 reviews)](https://www.trustpilot.com/review/fundedhero.com)
 - GitHub repository: [Funded Hero Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funded-hero-deals)
 - Activate: [Activate Funded Hero Discount Code](https://propfirmdiscount.com/go/fundedhero)
 - Firm page: [Funded Hero Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/funded-hero/)

@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 14158,
+    "title": "Giveaway 25K Instant Account (code PFD)",
+    "offer_type": "deal",
+    "discount_value": "25K Instant Account",
+    "scope": [
+      "Giveaway Entry By The Stated Route, No Discount Code To Enter Stated"
+    ],
+    "date_published": "2026-12-23",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-23",
+    "post_url": "https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/",
+    "prop_firm": "Funded Hero",
+    "prop_firm_slug": "funded-hero",
+    "standing_code": "PFD",
+    "standing_discount": "65%",
+    "activation_link": "https://propfirmdiscount.com/go/fundedhero",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-hero/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13136,
     "title": "60% Off Instant Elite and Every Challenge (code PFD)",
     "offer_type": "coupon",

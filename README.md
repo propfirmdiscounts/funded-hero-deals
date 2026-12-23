@@ -1,6 +1,6 @@
 # Funded Hero Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Funded Hero discount code is PFD — 65% OFF, which can be applied on the checkout page anytime. The newest is "60% Off Instant Elite and Every Challenge (code PFD)".
+As of December 2026, the verified Funded Hero discount code is PFD — 65% OFF, which can be applied on the checkout page anytime. The newest is "Giveaway 25K Instant Account (code PFD)".
 
 > At FundedHero, we pride ourselves on delivering an exceptional experience for traders worldwide. Our customers value our prompt and helpful service we respond quickly, provide clear guidance, and ensure every trader feels supported from day one. As a team, including our two CEO, we stay actively engaged with our community on Discord so you always have direct access to us when you need it.
 > Getting started with us is simple. We’ve designed our onboarding process to be straightforward and stress-free, giving you the tools and guidance to focus on your trading performance. When it comes to payouts, we process them quickly and reliably, so you can enjoy your earnings without delays. Our rules are fair and transparent, and our evaluation process is clear and easy to understand.
@@ -12,7 +12,7 @@ As of December 2026, the verified Funded Hero discount code is PFD — 65% OFF, 
 - Code: PFD
 - Discount: 65% off (what the code takes off the firm's newest deal; it applies to every Funded Hero deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-04
+- Last deal published: 2026-12-23
 - Trustpilot: [3.8/5 (465 reviews)](https://www.trustpilot.com/review/fundedhero.com)
 - GitHub repository: [Funded Hero Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funded-hero-deals)
 - Activate: [Activate Funded Hero Discount Code](https://propfirmdiscount.com/go/fundedhero)
@@ -20,14 +20,14 @@ As of December 2026, the verified Funded Hero discount code is PFD — 65% OFF, 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Funded Hero API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Funded Hero deal: 60% Off Instant Elite and Every Challenge (code PFD)
+## Latest Funded Hero deal: Giveaway 25K Instant Account (code PFD)
 
-- Published: 2026-11-04
-- Offer ends: Ended
-- Offer: 60% off
-- Scope: Instant Elite, $100K Account, All Challenges, Instant Accounts
+- Published: 2026-12-23
+- Offer ends: Limited time
+- Offer: 25K Instant Account
+- Scope: Giveaway Entry By The Stated Route, No Discount Code To Enter Stated
 - Code: PFD
-- Deal page: [Funded Hero Deal Page](https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/)
+- Deal page: [Funded Hero Deal Page](https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/)
 
 ## Funded Hero Discount Code & Deals History FAQ
 
@@ -41,18 +41,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funded Hero deal?**
 
-**60% Off Instant Elite and Every Challenge (code PFD)** — published 2026-11-04. Offer ends: Ended. The offer is 60% off.
+**Giveaway 25K Instant Account (code PFD)** — published 2026-12-23. Offer ends: Limited time. The offer is 25K Instant Account.
 
 ---
 
 ## Funded Hero Deals History
 
-Total deals tracked: **47**
+Total deals tracked: **48**
 
-### 2026 (44 deals)
+### 2026 (45 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-23 | Funded Hero: Giveaway 25K Instant Account (code PFD) | 25K Instant Account | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero/fundedhero-giveaway-25k-instant-account/) |
 | 2026-11-04 | Funded Hero: 60% Off Instant Elite and Every Challenge (code PFD) | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-60-off-100k-instant-elite/) |
 | 2026-10-27 | Funded Hero: 70% Off $100K Villain Challenge for Halloween (code PFD) | 70% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/) |
 | 2026-10-20 | Funded Hero: 62% Off All Accounts With Free Second Account (code PFD) | 62% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-62-off-all-accounts-bogo/) |
